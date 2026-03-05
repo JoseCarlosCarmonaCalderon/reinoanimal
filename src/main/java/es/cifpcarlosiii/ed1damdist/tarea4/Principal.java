@@ -1,7 +1,15 @@
 package es.cifpcarlosiii.ed1damdist.tarea4;
 
+/**
+ * Clase principal que ejecuta el programa y prueba el funcionamiento de los animales
+ * @author Jose Carlos
+ * @version 1.1
+ */
 public class Principal {
-
+    /**
+     * Método principal que inicia la ejecución del programa
+     * @param args {String[]} almacena los argumentos del programa
+     */
     public static void main(String[] args) {
 
 /*
